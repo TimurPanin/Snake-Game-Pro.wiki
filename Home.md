@@ -1,41 +1,75 @@
-Welcome to the Snake-Game-Pro wiki!
-# Snake Game Pro Wiki
+# Snake Game Pro - Документация
 
-## 📚 Документация
+Добро пожаловать в документацию **Snake Game Pro** - современной версии классической игры "Змейка" с множеством новых возможностей!
 
-- [🏠 Главная](Home)
-- [📦 Установка и настройка](Installation)
-- [🎮 Игровые режимы](Game-Modes)
-- [⚡ Пауэр-апы](Power-Ups)
-- [🏗️ Архитектура](Architecture)
-- [📖 API документация](API)
-- [🧪 Тестирование](Testing)
-- [🚀 Развертывание](Deployment)
-- [🤝 Вклад в проект](Contributing)
+## 🎮 О проекте
 
-## 🔗 Полезные ссылки
+Snake Game Pro - это продвинутая версия классической игры "Змейка", созданная на React с использованием лучших практик разработки. Проект включает в себя современную архитектуру, множество игровых режимов, систему пауэр-апов и профессиональную звуковую систему.
 
-- [GitHub репозиторий](https://github.com/TimurPanin/Snake-Game-Pro)
-- [Issues](https://github.com/TimurPanin/Snake-Game-Pro/issues)
-- [Discussions](https://github.com/TimurPanin/Snake-Game-Pro/discussions)
-- [Releases](https://github.com/TimurPanin/Snake-Game-Pro/releases)
+## ✨ Ключевые особенности
 
-## 📖 Быстрый старт
+- 🎯 **3 игровых режима**: Classic, Speed, Maze
+- ⚡ **6 пауэр-апов**: Speed Boost, Double Points, Ghost Mode, Shield, Time Freeze, Magnet
+- 🎵 **Автономная звуковая система** на Web Audio API
+- 🏆 **Система уровней и достижений**
+- 🎨 **Современный UI** с анимациями
+- 📱 **Адаптивный дизайн** для всех устройств
+- 🔧 **TypeScript поддержка**
+- 🧪 **Unit тесты** с Jest
+- 📦 **PWA готовность**
+
+## 🚀 Быстрый старт
 
 ```bash
+# Клонирование репозитория
 git clone https://github.com/TimurPanin/Snake-Game-Pro.git
 cd Snake-Game-Pro
+
+# Установка зависимостей
 npm install
+
+# Запуск в режиме разработки
 npm run dev
+
+# Запуск тестов
+npm test
 ```
 
-## 🎯 Основные возможности
+## 📚 Разделы документации
 
-- 🎮 3 игровых режима
-- ⚡ 6 пауэр-апов
-- 🎵 Автономная звуковая система
-- 🏆 Система уровней и достижений
-- 📱 Адаптивный дизайн
-- 🔧 TypeScript поддержка
-- 🧪 Unit тесты
-- 📦 PWA готовность
+- **[Установка и настройка](Installation.md)** - Как установить и настроить проект
+- **[Игровые режимы](Game-Modes.md)** - Описание всех режимов игры
+- **[Пауэр-апы](Power-Ups.md)** - Детальное описание бонусов
+- **[Архитектура](Architecture.md)** - Структура проекта и технические решения
+- **[API документация](API.md)** - Описание компонентов и хуков
+- **[Тестирование](Testing.md)** - Как запускать тесты и писать новые
+- **[Развертывание](Deployment.md)** - Как развернуть игру
+- **[Вклад в проект](Contributing.md)** - Как внести свой вклад
+
+## 🛠 Технологический стек
+
+- **Frontend**: React 18, TypeScript, CSS3
+- **Сборка**: Webpack 5, Babel
+- **Тестирование**: Jest, React Testing Library
+- **Линтинг**: ESLint
+- **Звук**: Web Audio API
+- **Хранение**: localStorage
+
+## 📊 Статистика проекта
+
+- **Размер**: ~1.4MB (оптимизировано)
+- **Время загрузки**: <2 секунды
+- **Производительность**: 60 FPS
+- **Покрытие кода**: Структурировано для тестирования
+
+## 🤝 Поддержка
+
+Если у вас есть вопросы или предложения:
+
+1. Создайте [Issue](https://github.com/TimurPanin/Snake-Game-Pro/issues)
+2. Напишите в [Discussions](https://github.com/TimurPanin/Snake-Game-Pro/discussions)
+3. Сделайте [Pull Request](https://github.com/TimurPanin/Snake-Game-Pro/pulls)
+
+---
+
+**Наслаждайтесь игрой! 🎮**
